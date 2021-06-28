@@ -1,4 +1,4 @@
-In leu of proper documentation, enjoy this sample nord script:
+In lieu of proper documentation, enjoy this sample nord script:
 
 ```
 fn fib(n) {
